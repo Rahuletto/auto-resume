@@ -1,11 +1,11 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.22)  22 NOV 2026 04:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 04:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **ai-resume.tex
 (./ai-resume.tex
 LaTeX2e <2026-11-01>
-L3 programming layer <2026-09-09>
+L3 programming layer <2026-11-16>
 (./resume.cls
 Document Class: resume 2010/07/10 v0.9 Resume class
 (/home/runner/.TinyTeX/texmf-dist/tex/latex/base/article.cls
@@ -159,7 +159,7 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 28
 )
 Package hyperref Info: Option `colorlinks' set `true' on input line 35.
 ) (/home/runner/.TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/11/15 v6.2 Page Geometry
+Package: geometry 2026/11/24 v6.3a Page Geometry
  (/home/runner/.TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 )
@@ -176,7 +176,7 @@ Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
 \Gm@layoutvoffset=\dimen164
 \Gm@dimlist=\toks19
 ) (/home/runner/.TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+File: l3backend-pdftex.def 2026-11-16 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count299
 ) (./ai-resume.aux)
 \openout1 = `ai-resume.aux'.
@@ -257,16 +257,16 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 {/home/runner/.TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] (./ai-resume.aux)
  ***********
 LaTeX2e <2026-11-01>
-L3 programming layer <2026-09-09>
+L3 programming layer <2026-11-16>
  ***********
 Package rerunfilecheck Info: File `ai-resume.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8697 strings out of 468958
- 136833 string characters out of 5454276
- 577363 words of memory out of 5000000
- 37842 multiletter control sequences out of 15000+600000
+ 8701 strings out of 468902
+ 136881 string characters out of 5452666
+ 578508 words of memory out of 5000000
+ 37902 multiletter control sequences out of 15000+600000
  630691 words of font info for 47 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  84i,7n,93p,708b,438s stack positions out of 10000i,1000n,20000p,200000b,200000s
